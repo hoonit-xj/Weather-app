@@ -1,0 +1,33 @@
+# 编译产物
+build/
+.gradle/
+app/build/
+*.apk
+*.aab
+*.ap_
+*.aar
+*.dex
+*.class
+bin/
+gen/
+out/
+release/
+
+# 本地 SDK 路径（每台机器不一样，必须忽略）
+local.properties
+
+# Android Studio 个人配置
+.idea/
+*.iml
+captures/
+.externalNativeBuild/
+.cxx/
+
+# 签名密钥（密钥泄露等于别人能伪装成你签名，绝对别传）
+*.jks
+*.keystore
+
+# 系统/日志
+*.log
+.DS_Store
+Thumbs.db
